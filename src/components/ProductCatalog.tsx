@@ -433,17 +433,17 @@ export function ProductCatalog() {
       <main className="container mx-auto px-4 py-5 sm:py-8">
         {/* Search & Filter */}
         <div className="flex flex-col sm:flex-row gap-3 mb-6">
-          <div className="relative flex-1">
-            <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
+          <div className="relative flex-1 min-w-0">
+            <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-4 w-4 sm:h-5 sm:w-5 text-muted-foreground" />
             <Input
               placeholder="ค้นหาสินค้า..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              className="pl-10 h-10 bg-white"
+              className="pl-10 sm:pl-11 h-10 sm:h-12 bg-white text-sm sm:text-base w-full"
             />
           </div>
           <Select value={filterCategory} onValueChange={setFilterCategory}>
-            <SelectTrigger className="w-full sm:w-[180px]">
+            <SelectTrigger className="w-full sm:w-[220px] h-10 sm:h-12 text-sm sm:text-base">
               <div className="flex items-center gap-2">
                 <Filter className="h-4 w-4 shrink-0" />
                 <SelectValue placeholder="Category" value={filterCategory === 'all' ? 'All Categories' : filterCategory} />
