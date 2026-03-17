@@ -488,10 +488,10 @@ export function ProductCatalog() {
                   <div className="mt-auto pt-1">
                     <div className="flex items-baseline gap-1">
                       <span className="text-lg sm:text-xl font-black text-black">฿{product.customerPrice?.toLocaleString()}</span>
-                      <span className="text-[9px] text-gray-400 font-bold lowercase">/ unit</span>
+                      <span className="text-[9px] text-gray-400 font-bold lowercase">/ ชิ้น</span>
                     </div>
                     {product.savings > 0 && <p className="text-[10px] text-green-600 font-bold">ประหยัด ฿{product.savings?.toLocaleString()}</p>}
-                    <p className="text-[9px] text-gray-400 mt-1">Min. {product.minOrder} · Stock {product.stock?.toLocaleString()}</p>
+                    <p className="text-[9px] text-gray-400 mt-1">ขั้นต่ำ. {product.minOrder} · คงเหลือ {product.stock?.toLocaleString()}</p>
                   </div>
 
                   <Button

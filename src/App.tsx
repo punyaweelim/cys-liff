@@ -5,7 +5,7 @@ import { Toaster } from "sonner";
 function App() {
   return (
     <BrowserRouter>
-      <Toaster position="top-left"/>
+      <Toaster position="top-left" mobileOffset="left" />
       <Routes>
         <Route path="/" element={<ProductCatalog />} />
         <Route path="/product-catalog" element={<ProductCatalog />} />
